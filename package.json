@@ -1,0 +1,61 @@
+{
+  "name": "antidetect-fingerprint-browser",
+  "version": "0.1.0",
+  "description": "Anti-detect fingerprint browser with multi-account isolation and fingerprint masking",
+  "main": "dist-electron/main.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "build:electron": "tsc -p tsconfig.electron.json && vite build",
+    "electron:dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && tsc -p tsconfig.electron.json && electron .\"",
+    "test": "vitest",
+    "lint": "eslint . --ext .ts,.vue",
+    "format": "prettier --write \"src/**/*.{ts,tsx,vue}\" \"electron/**/*.{ts}\" \"backend/**/*.{ts}\""
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "better-sqlite3": "^9.2.2",
+    "dotenv": "^16.3.1",
+    "fastify": "^4.25.2",
+    "pinia": "^2.1.7",
+    "uuid": "^9.0.1",
+    "vue": "^3.3.11"
+  },
+  "devDependencies": {
+    "@better-sqlite3/contrib": "^1.1.0",
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20.10.6",
+    "@types/uuid": "^9.0.7",
+    "@typescript-eslint/eslint-plugin": "^6.17.0",
+    "@typescript-eslint/parser": "^6.17.0",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "@vue/tsconfig": "^0.5.1",
+    "autoprefixer": "^10.4.16",
+    "concurrently": "^8.2.2",
+    "electron": "^28.0.0",
+    "eslint": "^8.56.0",
+    "eslint-plugin-vue": "^9.19.2",
+    "postcss": "^8.4.32",
+    "prettier": "^3.1.1",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8",
+    "vite-plugin-electron": "^0.28.4",
+    "vitest": "^1.1.0",
+    "wait-on": "^7.2.0"
+  },
+  "keywords": [
+    "antidetect",
+    "fingerprint-browser",
+    "multi-account",
+    "electron",
+    "vue"
+  ],
+  "author": "",
+  "license": "MIT"
+}
