@@ -1,0 +1,73 @@
+{
+  "name": "antidetect-fingerprint-browser",
+  "version": "1.0.0",
+  "description": "开源反检测指纹浏览器 - 支持多账号隔离、指纹伪装、代理支持、自动化",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "dev:electron": "wait-on http://localhost:5173 && electron .",
+    "build": "vite build && vite build --mode electron",
+    "build:web": "vite build",
+    "build:electron": "vite build --mode electron",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "lint": "eslint . --ext .ts,.vue --fix",
+    "typecheck": "vue-tsc --noEmit",
+    "db:migrate": "tsx database/migrate.ts"
+  },
+  "keywords": [
+    "fingerprint",
+    "browser",
+    "antidetect",
+    "electron",
+    "automation",
+    "multi-account"
+  ],
+  "author": "Antidetect Team",
+  "license": "MIT",
+  "dependencies": {
+    "@fastify/cors": "^8.4.1",
+    "@fastify/helmet": "^11.1.1",
+    "axios": "^1.6.2",
+    "better-sqlite3": "^9.2.2",
+    "dotenv": "^16.3.1",
+    "electron-is-dev": "^2.0.0",
+    "fastify": "^4.24.3",
+    "pinia": "^2.1.7",
+    "pino": "^8.16.2",
+    "uuid": "^9.0.1",
+    "vue": "^3.3.11",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/electron": "^1.6.10",
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20.10.4",
+    "@types/uuid": "^9.0.7",
+    "@typescript-eslint/eslint-plugin": "^6.13.2",
+    "@typescript-eslint/parser": "^6.13.2",
+    "@vitejs/plugin-vue": "^4.5.2",
+    "@vue/test-utils": "^2.4.3",
+    "autoprefixer": "^10.4.16",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "eslint": "^8.55.0",
+    "eslint-plugin-vue": "^9.19.2",
+    "jsdom": "^23.0.1",
+    "sass": "^1.69.5",
+    "tailwindcss": "^3.3.6",
+    "tsx": "^4.6.2",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8",
+    "vite-plugin-electron": "^0.15.5",
+    "vite-plugin-electron-renderer": "^0.14.5",
+    "vitest": "^1.1.0",
+    "vue-tsc": "^1.8.25",
+    "wait-on": "^7.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
